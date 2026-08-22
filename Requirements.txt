@@ -1,0 +1,5 @@
+chromadb
+pypd
+pyside6
+pyqt
+

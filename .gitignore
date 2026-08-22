@@ -1,0 +1,17 @@
+# Go
+/bin/
+/dist/
+*.exe
+
+# Python
+/venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
